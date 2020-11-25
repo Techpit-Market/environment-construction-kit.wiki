@@ -1,8 +1,9 @@
-# Windows対応方法（最終更新日2020年11月）
+## Windows対応方法（最終更新日2020年11月）
 1. 基本的にはCloud9（特に初学者向けの教材はMac,WindowsともにCloud9が望ましい）
 2. MacがDockerであればWindowsもDockerで対応
 　- Docker for Windowsの環境構築キットを使う(2020年11月現在、Windows10 homeではアップデートが必要)
 　- どうしてもアップデートしたくない場合はDocker Toolboxを使用（操作の違いについては環境構築キットに記載済み）
+3. 特別な事情がある場合のみローカル
 
 ## Dockerについて
 
@@ -26,6 +27,11 @@
 
 ### メモ
 - デフォルトでHomebrewがインストールされているので、Railsの環境構築はHomebrew
+- VPCはアカウント作成時に自動で作成されている→削除するとCloud9用のVPCを立ち上げなくてはいけないので面倒
 
 ### Cloud9使用時の注意点
+- Railsアプリケーションを立ち上げる場合、configファイルの修正が必要[参考](https://qiita.com/kodai_0122/items/67c6d390f18698950440)
+  - プレビューからアプリケーションが見れないときは、別ブラウザを立ち上げると見れる
+- SQLite 3.0をサポートしていない(Amazon Linux)→UbuntuであればOK?
+
 
