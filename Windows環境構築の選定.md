@@ -44,3 +44,8 @@
 |Ruby|2.6.3|
 |Rails|Rails 5.0.0|
 |Node.js|10.23.0|
+
+## VirtualBox×Vagrantはなぜだめなのか
+- VirtualBoxないにフォルダが作成されるためVScodeのセットアップ or vimでしか編集できない
+- GUIがないため初学者には難しい
+- VagrantFile（DockerFileみたいなもの）の書き方が難しい
