@@ -46,6 +46,6 @@
 |Node.js|10.23.0|
 
 ## VirtualBox×Vagrantはなぜだめなのか
-- VirtualBoxないにフォルダが作成されるためVScodeのセットアップ or vimでしか編集できない
+- VirtualBoxないにフォルダが作成されるためVScodeの設定をしなくてはいけない or vimでしか編集できない
 - GUIがないため初学者には難しい
 - VagrantFile（DockerFileみたいなもの）の書き方が難しい
