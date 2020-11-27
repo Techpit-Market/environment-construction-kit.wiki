@@ -42,7 +42,7 @@
 |:---|:---|
 |PHP|5.6.40|
 |Ruby|2.6.3|
-|Rails|Rails 5.0.0|
+|Rails|5.0.0|
 |Node.js|10.23.0|
 
 ## VirtualBox×Vagrantはなぜだめなのか
