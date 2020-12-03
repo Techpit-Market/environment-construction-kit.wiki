@@ -2,9 +2,10 @@
 1. 基本的にはCloud9（特に初学者向けの教材はMac,WindowsともにCloud9が望ましい）
 2. MacがDockerであればWindowsもDockerで対応
 
-　- Docker for Windowsの環境構築キットを使う(2020年11月現在、Windows10 homeではアップデートが必要)
+- Docker for Windowsの環境構築キットを使う(2020年11月現在、Windows10 homeではアップデートが必要)
 
-　- どうしてもアップデートしたくない場合はDocker Toolboxを使用（操作の違いについては環境構築キットに記載済み）
+- どうしてもアップデートしたくない場合はDocker Toolboxを使用（操作の違いについては環境構築キットに記載済み）
+
 3. 特別な事情がある場合のみローカル
 
 ## Dockerについて
